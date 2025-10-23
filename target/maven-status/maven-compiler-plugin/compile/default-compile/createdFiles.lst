@@ -1,0 +1,11 @@
+com\biblioteca\model\Rol.class
+com\biblioteca\config\DataInitializer.class
+com\biblioteca\repository\RolRepository.class
+com\biblioteca\service\UsuarioService.class
+com\biblioteca\SistemaBibliotecaApplication.class
+com\biblioteca\config\SecurityConfig.class
+com\biblioteca\model\TipoRol.class
+com\biblioteca\repository\UsuarioRepository.class
+com\biblioteca\model\Usuario.class
+com\biblioteca\service\CustomUserDetailsService.class
+com\biblioteca\controller\AuthController.class
