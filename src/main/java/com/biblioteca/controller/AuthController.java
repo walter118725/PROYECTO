@@ -12,6 +12,8 @@ import org.springframework.web.bind.annotation.ModelAttribute;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.servlet.mvc.support.RedirectAttributes;
 
+// todo: aun no agreguen logica de autorizacion, dejar pendiente
+// todo: necesitamos primero controllers: tecnico, cliente, asignacion
 @Controller
 public class AuthController {
     

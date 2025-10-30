@@ -9,6 +9,7 @@ import java.time.LocalDateTime;
 import java.util.HashSet;
 import java.util.Set;
 
+//todo: usuario base para cliente y tecnico
 @Entity
 @Table(name = "usuarios")
 public class Usuario {

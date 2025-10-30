@@ -13,7 +13,7 @@ import org.springframework.stereotype.Service;
 
 import java.util.Collection;
 import java.util.stream.Collectors;
-
+// todo: no es necesario para el parcial
 @Service
 public class CustomUserDetailsService implements UserDetailsService {
     
